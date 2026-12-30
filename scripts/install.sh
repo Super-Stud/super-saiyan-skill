@@ -3,15 +3,15 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
-SKILL_SRC="$REPO_ROOT/skills/skill-blueprint-research"
+SKILL_SRC="$REPO_ROOT/skills/super-saiyan-skill"
 TARGET="${1:-claude}"
 
 install_to() {
-  local dest="$1/skill-blueprint-research"
+  local dest="$1/super-saiyan-skill"
   mkdir -p "$1"
   rm -rf "$dest"
   ln -s "$SKILL_SRC" "$dest"
-  echo "Installed skill-blueprint-research -> $dest"
+  echo "Installed super-saiyan-skill -> $dest"
 }
 
 case "$TARGET" in

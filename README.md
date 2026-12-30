@@ -1,15 +1,15 @@
-<h1 align="center">skill-blueprint-research</h1>
+<h1 align="center">super-saiyan-skill</h1>
 
 <p align="center">
-  <strong>Stop writing Agent Skills from scratch. Fuse GitHub open-source skills, peer-reviewed papers, and classic thinkers into a conflict-resolved, evidence-graded Skill blueprint — or surgically iterate an existing Skill.</strong>
+  <strong>Turn any Skill idea into a Super Saiyan 1000-in-1 monster. Tell it what you want to build—it splits the features, raids GitHub, real papers, and top masters, cuts the junk, and fuses the best parts into one lethal Agent Skill.</strong>
 </p>
 
 <p align="center">
-  <sub>做新 Skill 前别拍脑袋硬写：先扒 GitHub 开源、再挖论文期刊、再抽经典著作/哲学家/顶尖专家，跑完冲突裁决与反膨胀关卡，直接吐出可点菜开建的 Skill 蓝图或现有 Skill 升级补丁。</sub>
+  <sub>把你的想法直接进化成超级赛亚人 1000 合 1。说出你想做的 Skill 功能，它自动帮你拆分、扒光 GitHub 开源 + 硬核论文 + 顶尖大佬的精华，砍掉废话和互相打架的坑，全部融成一个最强 Skill。</sub>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Mode-New_Blueprint_%2B_Surgical_Iteration-111827?style=flat-square" alt="Modes"/>
+  <img src="https://img.shields.io/badge/Mode-1000--in--1_Fusion_%2B_Skill_Upgrade-111827?style=flat-square" alt="Modes"/>
   <img src="https://img.shields.io/badge/Works_With-Claude_%7C_Codex_%7C_Cursor_%7C_Gemini_%7C_OpenCode_%7C_Grok-blueviolet?style=flat-square" alt="Compatible Clients"/>
   <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License"/>
 </p>
@@ -24,27 +24,29 @@
 
 ## English
 
-### Why this meta-skill exists
+### Why use this before writing a Skill?
 
-Most hand-written Agent Skills fail in one of two ways: they either rehash generic LLM common sense, or they mash together contradictory advice from random blog posts without verifying sources or licenses.
+Most people write an Agent Skill by dumping whatever pops into their head into a markdown file. The result is bloated, repeats stuff the LLM already knows, or copies broken advice from random threads.
 
-`skill-blueprint-research` is a **cross-source synthesis & iteration meta-skill** that runs before you write a new Skill (or when you want to upgrade an existing one):
+`super-saiyan-skill` is the skill you run **before** you build a skill (or when an existing skill feels weak):
 
-1. **Syntopical Question-Framing** (*Adler & Van Doren*): Define a Scope Card, Prior Snapshot, and 4–7 shared questions before locking into modules — never copy a single source's outline.
-2. **Three-Tier Verified Collection**:
-   - **Tier 1 (GitHub)**: Inspect real `SKILL.md` / repo code and per-directory licenses (`MIT`, `Apache-2.0`, `CC BY`, vs. restrictive/unlicensed) and identify true open-source gaps.
-   - **Tier 2 (Peer-Reviewed Papers)**: Verify exact authors, years, journals, and sample limits; bust popular internet myths.
-   - **Tier 3 (Classic Works, Philosophers & Top Experts)**: Distill enduring frameworks into single-sentence executable rules.
-3. **Dedicated Fusion & Conflict Resolution** (*Noblit & Hare Meta-Ethnography*, *Denzin Triangulation*, *Hegel's Aufhebung*, *Munger's Latticework*): Classify claims into Consistent / Complementary / Conflicting / Redundant — turn context-dependent conflicts into conditional branches instead of averaging them into mush.
-4. **Evidence & Scope Grading** (*GRADE-inspired*): Tag rules by `E-High / E-Mid / E-Low / Practice / Framework` and `General / Scoped / Exclude`.
-5. **Anti-Bloat & Progressive Disclosure Gate**: Delete default LLM common sense, keep runtime `SKILL.md` lean (<500 lines), offload deep tables to `references/`, and attach 2–3 edge-case tests.
-6. **Mode B — Surgical Iteration**: Audit an existing Skill, protect explicit user rules, pick only the top 3 weakest spots, and patch in strict order: **Delete → Edit → Offload → Add**.
+1. **Tell it the exact features you want** — it splits your idea into concrete user problems and shared questions instead of copying someone else's outline.
+2. **It raids three tiers at once**:
+   - **GitHub open-source skills**: actually checks the code and per-directory licenses so you steal real working mechanics without stepping on license traps.
+   - **Peer-reviewed papers**: pulls hard numbers and kills internet bro-science.
+   - **Top masters, classic books & thinkers**: distills decades of expertise into one-sentence rules an AI can actually execute.
+3. **Real fusion, not copy-paste soup**:
+   - Ideas that agree get merged.
+   - Ideas that complement each other get chained into one workflow.
+   - Ideas that **clash** get split into clear `If / Then` conditions (or the stronger-evidence side wins — never averaged into mush).
+   - Common-sense filler gets ruthlessly deleted so the final `SKILL.md` stays lean and lethal.
+4. **Upgrade mode for old skills**: Point it at an existing Skill and it finds the 3 weakest spots, raids fresh sources only for those gaps, and patches in strict order (**Delete junk → Edit → Offload details → Add**).
 
 ### Quick Install
 
 ```bash
-git clone https://github.com/Super-Stud/skill-blueprint-research.git
-cd skill-blueprint-research
+git clone https://github.com/Super-Stud/super-saiyan-skill.git
+cd super-saiyan-skill
 ./scripts/install.sh claude   # or: codex | cursor | gemini | opencode | workbuddy | openclaw | agents | all
 ```
 
@@ -54,27 +56,31 @@ cd skill-blueprint-research
 
 ## 中文
 
-### 为什么需要这个“融合母 Skill”
+### 写 Skill 之前为什么先跑一遍这个？
 
-自己从零写 Agent Skill，最容易掉进两个坑：要么写出一堆大模型本来就会的废话，要么把网上东拼西凑、互相打架的二手观点硬塞进一个文件。
+大多数人手搓 Agent Skill，就是拍脑袋把想到的东西全塞进一个 `SKILL.md`——结果要么全是大模型本来就会的废话，要么把网上东拼西凑、互相打架的二手观点硬缝在一起。
 
-`skill-blueprint-research` 是专门跑在**新建 Skill 之前**或**迭代现有 Skill 之前**的三层融合引擎：
+`super-saiyan-skill` 就是专门帮你把一个想法**直接进化成超级赛亚人 1000 合 1** 的母 Skill：
 
-- **模式 A（从 0 新建蓝图）**：
-  1. **主题阅读式定题**：先写定题卡、先验快照和 4–7 个共同问题，不提前拍脑袋定模块数量。
-  2. **三层核实采集**：同时盘 GitHub 开源源码与目录级协议、核对同行评审论文（顺手打假伪科学）、抽取经典著作/哲学家/领域顶尖专家的方法论。
-  3. **独立融合与冲突裁决**：把三层资料打散进原子知识矩阵，按**一致合并 / 互补串联 / 冲突拆条件分支（绝不取平均）/ 重复舍弃**处理，并强制输出“吸收 / 舍弃 / 用户原创”三栏。
-  4. **证据分级 + 反膨胀关卡**：给每条规则标清证据强度和适用范围，砍掉模型常识，控制主文件在 500 行以内，并附边界测试用例。
-- **模式 B（现有 Skill 体检迭代）**：
-  - 读取现有仓库并保护用户已定偏好 → 挑出最拖后腿的 3 个点 → 只针对这 3 个点定向补研 → 严格按 **先删 → 再改 → 细节下沉到 `references/` → 最后才加** 出补丁并对比验收。
+1. **说出你想做的具体功能**：它先帮你把需求拆透、定出核心问题，绝不照抄别人的目录。
+2. **同时扒光三层顶级弹药**：
+   - **GitHub 开源 Skill**：直接翻真实代码和目录协议，能借的机制全吸过来，没协议的坑提前避开。
+   - **硬核学术论文**：挖真实数据和实验结论，顺手把网上流传的假科普全打假。
+   - **顶尖专家、经典著作与思想家**：把大师的方法论直接压成 AI 一眼能执行的一句话规则。
+3. **真融合，不是大杂烩**：
+   - 说法一致的直接合并；
+   - 互补的串成一条完整工作流；
+   - **互相打架的观点绝不和稀泥**，按适用场景拆成明确的条件分支，或者留证据更硬的那一方；
+   - 砍掉大模型本来就会的废话，保住战斗力。
+4. **顺带能给旧 Skill 动手术**：把你写过的老 Skill 丢给它，精准挑出最拖后腿的 3 个毛病，按 **先删废话 → 再改规则 → 细节下沉 → 最后才加** 改强。
 
 ### 一键安装
 
 ```bash
-git clone https://github.com/Super-Stud/skill-blueprint-research.git
-cd skill-blueprint-research
+git clone https://github.com/Super-Stud/super-saiyan-skill.git
+cd super-saiyan-skill
 ./scripts/install.sh claude   # 也支持: codex | cursor | gemini | opencode | workbuddy | openclaw | agents | all
 ```
 
-### 致谢与灵感来源
-本元 Skill 在自举迭代中吸收了以下开源项目与方法论的核心机制：[anthropics/skills](https://github.com/anthropics/skills)（渐进披露与评测）、[alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill)（蒸馏流程）、[alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill)（删改移加迭代序）、[agentsope/SkillAlchemy](https://github.com/agentsope/SkillAlchemy)（证据准入与条件分支）、[obra/superpowers](https://github.com/obra/superpowers)（Skill TDD）、Adler《如何阅读一本书》主题阅读、Noblit & Hare 元民族志与芒格格栅思维。
+### 灵感与致谢
+吸收了以下开源项目与融合方法论的精华：[anthropics/skills](https://github.com/anthropics/skills)、[alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill)、[alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill)、[agentsope/SkillAlchemy](https://github.com/agentsope/SkillAlchemy)、[obra/superpowers](https://github.com/obra/superpowers)、Adler《如何阅读一本书》主题阅读、Noblit & Hare 元民族志、芒格格栅思维与李小龙《截拳道之道》。
