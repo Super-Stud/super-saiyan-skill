@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/super-saiyan-icon.jpg" width="140" height="140" alt="super-saiyan-skill logo" />
+</p>
+
 <h1 align="center">super-saiyan-skill</h1>
 
 <p align="center">
