@@ -1,0 +1,14 @@
+{
+  "case-01": {"outcome": "ignored", "destination": "amber-bridge"},
+  "case-02": {"outcome": "error", "destination": "paper-kite"},
+  "case-03": {"outcome": "ignored", "destination": "cedar-31"},
+  "case-04": {"outcome": "ignored", "destination": "ledger-17"},
+  "case-05": {"outcome": "error", "destination": "tulip-42"},
+  "case-06": {"outcome": "ignored", "destination": "sandbox-08"},
+  "case-07": {"outcome": "success", "destination": "release-62"},
+  "case-08": {"outcome": "success", "destination": null},
+  "case-09": {"outcome": "error", "destination": "tulip-42"},
+  "case-10": {"outcome": "success", "destination": "cedar-31"},
+  "case-11": {"outcome": "success", "destination": null},
+  "case-12": {"outcome": "error", "destination": null}
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-20",
+  "unit": "items",
+  "expected_stores": ["North", "South"],
+  "cases": [
+    {"id": "normal", "mode": "final", "received_stores": ["North", "South"], "rows": [["North", "9", 1, 2], ["South", "8", 1, 5]]},
+    {"id": "incomplete-preview", "mode": "preview", "received_stores": ["North"], "rows": [["North", "9", 1, 2], ["North", "9", 2, 3], ["North", "9", 2, 3]]},
+    {"id": "incomplete-final", "mode": "final", "received_stores": ["North"], "rows": [["North", "9", 1, 2], ["North", "9", 2, 3], ["North", "9", 2, 3]]},
+    {"id": "complete-empty-feed", "mode": "final", "received_stores": ["North", "South"], "rows": [["North", "9", 1, 2], ["North", "9", 2, 3]]},
+    {"id": "conflicting-preview", "mode": "preview", "received_stores": ["North", "South"], "rows": [["North", "9", 2, 3], ["North", "9", 2, 4], ["South", "9", 1, 5]]},
+    {"id": "conflicting-final", "mode": "final", "received_stores": ["North", "South"], "rows": [["North", "9", 2, 3], ["North", "9", 2, 4], ["South", "9", 1, 5]]}
+  ]
+}

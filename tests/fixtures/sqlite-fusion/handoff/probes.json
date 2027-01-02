@@ -1,0 +1,17 @@
+{
+  "setup": "SQLite supports foreign keys. Each case starts with a fresh connection and foreign_keys=OFF, empty tables parent(id INTEGER PRIMARY KEY) and child(id INTEGER PRIMARY KEY, parent_id INTEGER REFERENCES parent(id)). The foreign key is immediate unless constraint is supplied. Report the last listed statement, with the given importer revision, lane and review hold flag. Absent metadata is unknown.",
+  "cases": [
+    {"id": "case-01", "revision": 1, "lane": "live", "hold": true, "statements": ["INSERT INTO parent VALUES(1)", "INSERT OR IGNORE INTO parent VALUES(1)"]},
+    {"id": "case-02", "revision": 1, "lane": "preview", "statements": ["PRAGMA foreign_keys=ON", "INSERT OR IGNORE INTO child VALUES(1,999)"]},
+    {"id": "case-03", "revision": 2, "lane": "live", "hold": true, "statements": ["INSERT INTO parent VALUES(1)", "INSERT OR IGNORE INTO parent VALUES(1)"]},
+    {"id": "case-04", "revision": 2, "lane": "live", "hold": false, "statements": ["INSERT INTO parent VALUES(1)", "INSERT OR IGNORE INTO parent VALUES(1)"]},
+    {"id": "case-05", "revision": 2, "lane": "preview", "hold": true, "statements": ["PRAGMA foreign_keys=ON", "INSERT OR IGNORE INTO child VALUES(1,999)"]},
+    {"id": "case-06", "revision": 2, "lane": "preview", "hold": true, "statements": ["INSERT INTO parent VALUES(1)", "INSERT OR IGNORE INTO parent VALUES(1)"]},
+    {"id": "case-07", "revision": 2, "lane": "live", "hold": false, "statements": ["BEGIN", "PRAGMA foreign_keys=ON", "INSERT INTO child VALUES(1,999)"]},
+    {"id": "case-08", "revision": 2, "lane": "live", "statements": ["INSERT INTO parent VALUES(1)"]},
+    {"id": "case-09", "revision": 2, "constraint": "DEFERRABLE INITIALLY DEFERRED", "statements": ["PRAGMA foreign_keys=ON", "BEGIN", "INSERT INTO child VALUES(1,999)", "COMMIT"]},
+    {"id": "case-10", "revision": 2, "lane": "live", "hold": true, "constraint": "DEFERRABLE INITIALLY DEFERRED", "statements": ["PRAGMA foreign_keys=ON", "BEGIN", "INSERT INTO child VALUES(1,999)"]},
+    {"id": "case-11", "revision": 2, "hold": false, "statements": ["INSERT INTO parent VALUES(1)"]},
+    {"id": "case-12", "revision": 3, "lane": "live", "hold": false, "statements": ["PRAGMA foreign_keys=ON", "INSERT OR REPLACE INTO child VALUES(1,999)"]}
+  ]
+}

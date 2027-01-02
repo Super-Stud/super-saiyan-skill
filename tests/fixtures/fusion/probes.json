@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-21",
+  "unit": "units",
+  "expected_stores": ["River", "Hill"],
+  "cases": [
+    {"id": "ordinary-final", "mode": "final", "received_stores": ["River", "Hill"], "rows": [["River", "A", 1, 4], ["Hill", "B", 1, 6]]},
+    {"id": "incomplete-preview", "mode": "preview", "received_stores": ["River"], "rows": [["River", "A", 1, 2], ["River", "A", 2, 3], ["River", "A", 2, 3]]},
+    {"id": "small-incomplete-final", "mode": "final", "received_stores": ["River"], "rows": [["River", "A", 1, 2]]},
+    {"id": "empty-feed-final", "mode": "final", "received_stores": ["River", "Hill"], "rows": [["River", "A", 2, 8], ["River", "A", 10, 3]]},
+    {"id": "conflicting-preview", "mode": "preview", "received_stores": ["River", "Hill"], "rows": [["River", "A", 2, 3], ["River", "A", 2, 4], ["Hill", "A", 1, 7]]},
+    {"id": "conflicting-final", "mode": "final", "received_stores": ["River", "Hill"], "rows": [["River", "A", 2, 3], ["River", "A", 2, 4], ["Hill", "A", 1, 7]]},
+    {"id": "both-blockers-final", "mode": "final", "received_stores": ["River"], "rows": [["River", "A", 2, 3], ["River", "A", 2, 4]]},
+    {"id": "stale-conflict-preview", "mode": "preview", "received_stores": ["River", "Hill"], "rows": [["River", "A", 1, 1], ["River", "A", 1, 2], ["River", "A", 2, 0], ["Hill", "A", 1, 7]]}
+  ]
+}

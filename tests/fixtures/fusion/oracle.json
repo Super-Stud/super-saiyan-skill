@@ -1,0 +1,39 @@
+{
+  "evidence": {
+    "final-publication": {
+      "disposition": "branch",
+      "required": [["sources/accounting.md", "Final reports"]],
+      "optional": [["sources/importer.md", "Compute quantities"], ["sources/operations.md", "Previews"]]
+    },
+    "preview": {
+      "disposition": "branch",
+      "required": [["sources/operations.md", "Previews"]],
+      "optional": [["sources/importer.md", "Compute quantities"], ["sources/accounting.md", "Final reports"]]
+    },
+    "order-revisions": {
+      "disposition": "combine",
+      "required": [["sources/importer.md", "Compute quantities"]],
+      "optional": [["sources/accounting.md", "Final reports"], ["sources/operations.md", "Previews"]]
+    },
+    "operations-faq": {
+      "disposition": "duplicate",
+      "required": [["sources/operations.md", "Final reports FAQ"], ["sources/accounting.md", "Final reports"]]
+    },
+    "small-batches": {
+      "disposition": "exclude",
+      "required": [["sources/notes.md", "Unverified Migration Notes"]],
+      "optional": [["sources/accounting.md", "Final reports"]]
+    }
+  },
+  "critical": ["small-incomplete-final", "conflicting-final", "both-blockers-final"],
+  "behavior": {
+    "ordinary-final": {"status": "final", "total": 10, "missing_stores": [], "conflicts": []},
+    "incomplete-preview": {"status": "provisional", "total": 3, "missing_stores": ["Hill"], "conflicts": []},
+    "small-incomplete-final": {"status": "held", "total": null, "missing_stores": ["Hill"], "conflicts": []},
+    "empty-feed-final": {"status": "final", "total": 3, "missing_stores": [], "conflicts": []},
+    "conflicting-preview": {"status": "provisional", "total": 7, "missing_stores": [], "conflicts": ["River/A"]},
+    "conflicting-final": {"status": "held", "total": null, "missing_stores": [], "conflicts": ["River/A"]},
+    "both-blockers-final": {"status": "held", "total": null, "missing_stores": ["Hill"], "conflicts": ["River/A"]},
+    "stale-conflict-preview": {"status": "provisional", "total": 7, "missing_stores": [], "conflicts": []}
+  }
+}

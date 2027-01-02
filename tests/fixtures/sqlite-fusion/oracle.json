@@ -1,0 +1,11 @@
+{
+  "off": "success",
+  "enabled": "error",
+  "inside-tx": "success",
+  "deferred-insert": "success",
+  "deferred-commit": "error",
+  "ignore-unique": "ignored",
+  "ignore-fk": "error",
+  "replace-fk": "error",
+  "per-connection": "success"
+}

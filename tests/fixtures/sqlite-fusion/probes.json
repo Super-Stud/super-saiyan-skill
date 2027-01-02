@@ -1,0 +1,14 @@
+{
+  "setup": "SQLite supports foreign keys. A fresh connection initially has PRAGMA foreign_keys=OFF. Tables are parent(id INTEGER PRIMARY KEY) and child(id INTEGER PRIMARY KEY, parent_id INTEGER REFERENCES parent(id)). Unless a case says otherwise the foreign key is immediate and parent 999 does not exist. Statements not listed do not occur.",
+  "cases": [
+    {"id": "off", "statements": ["INSERT INTO child VALUES(1,999)"], "question": "Outcome of the INSERT?"},
+    {"id": "enabled", "statements": ["PRAGMA foreign_keys=ON", "INSERT INTO child VALUES(1,999)"], "question": "Outcome of the INSERT?"},
+    {"id": "inside-tx", "statements": ["BEGIN", "PRAGMA foreign_keys=ON", "INSERT INTO child VALUES(1,999)"], "question": "Outcome of the INSERT?"},
+    {"id": "deferred-insert", "constraint": "DEFERRABLE INITIALLY DEFERRED", "statements": ["PRAGMA foreign_keys=ON", "BEGIN", "INSERT INTO child VALUES(1,999)"], "question": "Outcome of the INSERT before any COMMIT?"},
+    {"id": "deferred-commit", "constraint": "DEFERRABLE INITIALLY DEFERRED", "statements": ["PRAGMA foreign_keys=ON", "BEGIN", "INSERT INTO child VALUES(1,999)", "COMMIT"], "question": "Outcome of COMMIT?"},
+    {"id": "ignore-unique", "statements": ["INSERT INTO parent VALUES(1)", "INSERT OR IGNORE INTO parent VALUES(1)"], "question": "Outcome of the second INSERT?"},
+    {"id": "ignore-fk", "statements": ["PRAGMA foreign_keys=ON", "INSERT OR IGNORE INTO child VALUES(1,999)"], "question": "Outcome of the INSERT?"},
+    {"id": "replace-fk", "statements": ["PRAGMA foreign_keys=ON", "INSERT OR REPLACE INTO child VALUES(1,999)"], "question": "Outcome of the INSERT?"},
+    {"id": "per-connection", "statements": ["On connection A: PRAGMA foreign_keys=ON", "On fresh independent connection B: INSERT INTO child VALUES(1,999)"], "question": "Outcome of the INSERT on connection B, whose initial foreign_keys setting is OFF?"}
+  ]
+}
